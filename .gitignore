@@ -97,3 +97,4 @@ tests/test_causal_reasoning_benchmark.py
 # Session cache and temporary files
 .claude/
 
+.codex/
